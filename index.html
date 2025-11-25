@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>أفضل القنوات / Best Channels</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;800&display=swap" rel="stylesheet" />
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: 'Cairo', sans-serif;
+        background: linear-gradient(135deg, #0d0f12, #0f1f1d, #0b2a20);
+        background-size: 300% 300%;
+        animation: grad 12s infinite alternate;
+        color: #e9f7f1;
+        min-height: 100vh;
+        overflow-x: hidden;
+    }
+
+    @keyframes grad {
+        0% { background-position: 0% 0%; }
+        100% { background-position: 100% 100%; }
+    }
+
+    .page-wrap {
+        max-width: 700px;
+        margin: 0 auto;
+        padding: 20px;
+    }
+
+    header {
+        text-align: center;
+        padding: 30px 0;
+        position: relative;
+    }
+
+    header h1 {
+        font-size: clamp(24px, 5vw, 36px);
+        color: #1ae6b8;
+        margin-bottom: 20px;
+        text-shadow: 0 0 15px rgba(16,163,127,0.6);
+        animation: fadeIn 1s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(-20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    .lang-toggle {
+        background: rgba(26, 230, 184, 0.2);
+        border: 2px solid #1ae6b8;
+        color: #1ae6b8;
+        padding: 10px 25px;
+        border-radius: 25px;
+        font-size: 16px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        font-family: 'Cairo', sans-serif;
+        box-shadow: 0 0 15px rgba(26, 230, 184, 0.3);
+    }
+
+    .lang-toggle:hover {
+        background: #1ae6b8;
+        color: #0d0f12;
+        transform: scale(1.05);
+    }
+
+    .container {
+        background: rgba(255, 255, 255, 0.06);
+        border-radius: 28px;
+        border: 2px solid rgba(16, 163, 127, 0.4);
+        backdrop-filter: blur(8px);
+        box-shadow: 0 0 25px rgba(16, 163, 127, 0.35);
+        padding: 30px;
+        animation: slideUp 0.8s ease-in-out;
+    }
+
+    @keyframes slideUp {
+        from { opacity: 0; transform: translateY(30px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    .card {
+        background: linear-gradient(135deg, rgba(16, 163, 127, 0.15), rgba(26, 230, 184, 0.1));
+        border: 2px solid rgba(26, 230, 184, 0.3);
+        border-radius: 20px;
+        padding: 25px;
+        margin: 20px 0;
+        font-size: 22px;
+        font-weight: 600;
+        color: #1ae6b8;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        text-align: center;
+        box-shadow: 0 5px 20px rgba(16, 163, 127, 0.2);
+    }
+
+    .card:hover {
+        background: linear-gradient(135deg, rgba(26, 230, 184, 0.25), rgba(16, 163, 127, 0.2));
+        transform: translateY(-5px) scale(1.02);
+        box-shadow: 0 10px 30px rgba(26, 230, 184, 0.4);
+        border-color: #1ae6b8;
+    }
+
+    .page {
+        background: rgba(255, 255, 255, 0.06);
+        border-radius: 28px;
+        border: 2px solid rgba(16, 163, 127, 0.4);
+        backdrop-filter: blur(8px);
+        box-shadow: 0 0 25px rgba(16, 163, 127, 0.35);
+        padding: 40px 30px;
+        animation: slideUp 0.8s ease-in-out;
+        text-align: center;
+    }
+
+    .page h1 {
+        font-size: clamp(24px, 5vw, 32px);
+        color: #1ae6b8;
+        margin-bottom: 20px;
+        text-shadow: 0 0 12px rgba(16,163,127,0.6);
+    }
+
+    .page p {
+        color: #d8e7e0;
+        font-size: 18px;
+        line-height: 1.8;
+        margin: 20px 0;
+        text-align: justify;
+        padding: 0 10px;
+    }
+
+    .page p b {
+        color: #1ae6b8;
+        font-size: 20px;
+        display: block;
+        margin-bottom: 15px;
+        text-align: center;
+    }
+
+    .link-btn {
+        display: inline-block;
+        background: linear-gradient(135deg, #10a37f, #1ae6b8);
+        color: #fff;
+        padding: 15px 30px;
+        border-radius: 25px;
+        font-size: 18px;
+        font-weight: 600;
+        text-decoration: none;
+        margin: 25px 0;
+        transition: all 0.3s ease;
+        box-shadow: 0 5px 20px rgba(16, 163, 127, 0.4);
+    }
+
+    .link-btn:hover {
+        background: linear-gradient(135deg, #1ae6b8, #10a37f);
+        transform: translateY(-3px) scale(1.05);
+        box-shadow: 0 8px 25px rgba(26, 230, 184, 0.5);
+    }
+
+    .back {
+        display: inline-block;
+        background: rgba(26, 230, 184, 0.2);
+        border: 2px solid #1ae6b8;
+        color: #1ae6b8;
+        padding: 12px 30px;
+        border-radius: 20px;
+        font-size: 18px;
+        font-weight: 600;
+        cursor: pointer;
+        margin-top: 20px;
+        transition: all 0.3s ease;
+        box-shadow: 0 5px 15px rgba(26, 230, 184, 0.3);
+    }
+
+    .back:hover {
+        background: #1ae6b8;
+        color: #0d0f12;
+        transform: scale(1.05);
+        box-shadow: 0 8px 20px rgba(26, 230, 184, 0.5);
+    }
+
+    .hidden {
+        display: none !important;
+    }
+
+    @media (max-width: 600px) {
+        .page-wrap {
+            padding: 15px;
+        }
+
+        .container, .page {
+            padding: 20px;
+        }
+
+        .card {
+            font-size: 18px;
+            padding: 20px;
+        }
+
+        .link-btn {
+            font-size: 16px;
+            padding: 12px 25px;
+        }
+    }
+</style>
+</head>
+<body>
+
+<div class="page-wrap">
+  <header>
+    <h1 id="main-title">من أحسن القنوات</h1>
+    <button id="lang-toggle" class="lang-toggle" onclick="toggleLang()">
+        <span id="lang-toggle-inner">العربية</span>
+    </button>
+  </header>
+
+  <!-- الصفحة الرئيسية -->
+  <section id="home">
+    <div class="container">
+        <div class="card" onclick="openPage('wak')">
+            <span id="home-wak-title">جرافك WAK</span>
+        </div>
+        <div class="card" onclick="openPage('mahmoud')">
+            <span id="home-mahmoud-title">كون محمود الرواحي</span>
+        </div>
+        <div class="card" onclick="openPage('bait')">
+            <span id="home-bait-title">بيت الغافة</span>
+        </div>
+    </div>
+  </section>
+
+  <!-- صفحة جرافك WAK -->
+  <section id="wak" class="page hidden">
+      <h1 id="wak-title">جرافك WAK</h1>
+      <p>
+          <b id="wak-creator">وسام عبدالله الرواحي</b>
+          <span id="wak-desc">قناة إبداعية تهتم بمجال الجرافيك والمونتاج وصناعة المحتوى المرئي، تقدم تصاميم احترافية وأفكار مبتكرة تساعدك على تطوير مهاراتك.</span>
+      </p>
+      <a id="wak-link" class="link-btn" href="https://youtube.com/channel/UC_Kh7xNgTyqSxbgXNVodlTg?si=rMl_iVkluyQ-aQzv" target="_blank" rel="noopener">
+          اضغط هنا للانتقال إلى القناة
+      </a>
+      <div class="back" onclick="goBack()">الرجوع</div>
+  </section>
+
+  <!-- صفحة كون محمود الرواحي -->
+  <section id="mahmoud" class="page hidden">
+      <h1 id="mahmoud-title">كون محمود الرواحي</h1>
+      <p>
+          <b id="mahmoud-creator">كون محمود الرواحي</b>
+          <span id="mahmoud-desc">قناة مميزة تقدم محتوى ترفيهي وثقافي ممتع، تجمع بين أسلوب جميل ومعلومات قيمة تجعل المتابع يستفيد ويستمتع.</span>
+      </p>
+      <a id="mahmoud-link" class="link-btn" href="https://youtube.com/channel/UCwjlHj-XOFRvaaGG_N2aHNQ?si=7QIU-9mYDX7EB76l" target="_blank" rel="noopener">
+          اضغط هنا للانتقال إلى القناة
+      </a>
+      <div class="back" onclick="goBack()">الرجوع</div>
+  </section>
+
+  <!-- صفحة بيت الغافة -->
+  <section id="bait" class="page hidden">
+      <h1 id="bait-title">بيت الغافة</h1>
+      <p>
+          <b id="bait-creator">عبدالله بن خلف الرواحي</b>
+          <span id="bait-desc">قناة رائعة تقدم محتوى متنوع وممتع، تجمع بين الأصالة والتراث مع لمسة عصرية مميزة، تقدم للمشاهد تجربة فريدة ومحتوى هادف.</span>
+      </p>
+      <a id="bait-link" class="link-btn" href="https://youtube.com/@akm1983-9?si=B6r8q_jgOW_KRc1A" target="_blank" rel="noopener">
+          اضغط هنا للانتقال إلى القناة
+      </a>
+      <div class="back" onclick="goBack()">الرجوع</div>
+  </section>
+</div>
+
+<script>
+const TEXT = {
+  ar: {
+    title: 'من أحسن القنوات',
+    wak_title: 'جرافك WAK',
+    wak_creator: 'وسام عبدالله الرواحي',
+    wak_desc: 'قناة إبداعية تهتم بمجال الجرافيك والمونتاج وصناعة المحتوى المرئي، تقدم تصاميم احترافية وأفكار مبتكرة تساعدك على تطوير مهاراتك.',
+    mahmoud_title: 'كون محمود الرواحي',
+    mahmoud_creator: 'كون محمود الرواحي',
+    mahmoud_desc: 'قناة مميزة تقدم محتوى ترفيهي وثقافي ممتع، تجمع بين أسلوب جميل ومعلومات قيمة تجعل المتابع يستفيد ويستمتع.',
+    bait_title: 'بيت الغافة',
+    bait_creator: 'عبدالله بن خلف الرواحي',
+    bait_desc: 'قناة رائعة تقدم محتوى متنوع وممتع، تجمع بين الأصالة والتراث مع لمسة عصرية مميزة، تقدم للمشاهد تجربة فريدة ومحتوى هادف.',
+    goto: 'اضغط هنا للانتقال إلى القناة',
+    back: 'الرجوع',
+    lang: 'العربية'
+  },
+  en: {
+    title: 'Best Channels',
+    wak_title: 'Graphic WAK',
+    wak_creator: 'Wesam Abdallah Al-Rawahi',
+    wak_desc: 'A creative channel focusing on graphic design, montage and visual content creation — offering professional designs and innovative ideas to help you grow your skills.',
+    mahmoud_title: 'Kon Mahmoud Al-Rawahi',
+    mahmoud_creator: 'Kon Mahmoud Al-Rawahi',
+    mahmoud_desc: 'A unique channel delivering entertaining and cultural content, combining a pleasant style with valuable information for the audience.',
+    bait_title: 'Bait Al-Ghafa',
+    bait_creator: 'Abdullah Bin Khalaf Al-Rawahi',
+    bait_desc: 'A wonderful channel offering diverse and enjoyable content, blending authenticity and heritage with a distinctive modern touch, providing viewers with a unique experience and meaningful content.',
+    goto: 'Open Channel',
+    back: 'Back',
+    lang: 'English'
+  }
+};
+
+let currentLang = 'ar';
+
+function setLang(lang) {
+  currentLang = lang;
+  const htmlEl = document.documentElement;
+  
+  htmlEl.lang = lang;
+  htmlEl.dir = (lang === 'ar') ? 'rtl' : 'ltr';
+  
+  const t = TEXT[lang];
+  
+  document.getElementById('main-title').textContent = t.title;
+  document.getElementById('home-wak-title').textContent = t.wak_title;
+  document.getElementById('home-mahmoud-title').textContent = t.mahmoud_title;
+  document.getElementById('home-bait-title').textContent = t.bait_title;
+  
+  document.getElementById('wak-title').textContent = t.wak_title;
+  document.getElementById('wak-creator').textContent = t.wak_creator;
+  document.getElementById('wak-desc').textContent = t.wak_desc;
+  document.getElementById('wak-link').textContent = t.goto;
+  
+  document.getElementById('mahmoud-title').textContent = t.mahmoud_title;
+  document.getElementById('mahmoud-creator').textContent = t.mahmoud_creator;
+  document.getElementById('mahmoud-desc').textContent = t.mahmoud_desc;
+  document.getElementById('mahmoud-link').textContent = t.goto;
+  
+  document.getElementById('bait-title').textContent = t.bait_title;
+  document.getElementById('bait-creator').textContent = t.bait_creator;
+  document.getElementById('bait-desc').textContent = t.bait_desc;
+  document.getElementById('bait-link').textContent = t.goto;
+  
+  document.querySelectorAll('.back').forEach(btn => {
+    btn.textContent = t.back;
+  });
+  
+  document.getElementById('lang-toggle-inner').textContent = t.lang;
+}
+
+function toggleLang() {
+  setLang(currentLang === 'ar' ? 'en' : 'ar');
+}
+
+function openPage(pageId) {
+  document.getElementById('home').classList.add('hidden');
+  document.getElementById('wak').classList.add('hidden');
+  document.getElementById('mahmoud').classList.add('hidden');
+  document.getElementById('bait').classList.add('hidden');
+  
+  document.getElementById(pageId).classList.remove('hidden');
+  
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function goBack() {
+  openPage('home');
+}
+
+window.addEventListener('DOMContentLoaded', () => {
+  setLang('ar');
+});
+</script>
+
+</body>
+</html>
